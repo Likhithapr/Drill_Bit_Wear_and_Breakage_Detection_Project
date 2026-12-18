@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drill Detection System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>DRILL DETECTION SYSTEM</h1>
+    <p>Smart Monitoring and Detection Using Sensors</p>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#objectives">Objectives</a>
+        <a href="#components">Components</a>
+        
+        <a href="#working">Working</a>
+        <a href="#dashboard">Live Monitoring</a>
+        <a href="#team">Our Team</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Smart Drill Monitoring System</h2>
+    <p>An intelligent system to detect and monitor drilling activity using sensors and RP2040.</p>
+    <a href="#about" class="btn">Explore Project</a>
+</section>
+
+
+<section id="about">
+    <h2>About Our Project</h2>
+
+    <p>
+        The Smart Drill Monitoring System is an intelligent
+        monitoring solution developed to enhance the safety,
+        reliability, and operational efficiency of drilling
+        machines. The system is powered by the RP2040
+        microcontroller and integrates multiple sensors to
+        continuously monitor critical machine parameters.
+    </p>
+
+    <p>
+        By analyzing vibration, electrical current, and
+        temperature variations, the system helps identify
+        abnormal operating conditions at an early stage.
+        Real-time information is presented through an OLED
+        display, while LED indicators and an audible buzzer
+        provide alerts whenever irregularities are detected.
+    </p>
+
+    <p>
+        The proposed system aims to support predictive
+        maintenance, reduce unexpected machine downtime,
+        improve operational safety, and provide a reliable
+        approach to intelligent drilling machine monitoring.
+    </p>
+</section>
+
+
+
+<section id="objectives">
+    <h2>Project Objectives</h2>
+
+    <ul>
+        <li>
+            To develop an intelligent drilling machine
+            monitoring system using the RP2040 microcontroller.
+        </li>
+
+        <li>
+            To continuously monitor machine vibration and
+            detect abnormal mechanical activities using the
+            MPU6050 sensor.
+        </li>
+
+        <li>
+            To monitor electrical current consumption and
+            identify unusual variations during drilling
+            operations.
+        </li>
+
+        <li>
+            To monitor machine operating temperature and
+            identify excessive temperature conditions.
+        </li>
+
+        <li>
+            To provide real-time monitoring of machine
+            parameters through an OLED display.
+        </li>
+
+        <li>
+            To implement visual and audio alert mechanisms
+            using LED indicators and a buzzer.
+        </li>
+
+        <li>
+            To improve operational safety, support preventive
+            maintenance, and reduce unexpected machine downtime.
+        </li>
+    </ul>
+</section>
+
+
+<section id="components">
+    <h2>Components Used</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="images/ESP32 GLYPH C3.webp" alt="RP2040">
+            <h3>ESP32 GLYPH C3</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/MPU6050 Sensor.avif" alt="MPU6050">
+            <h3>MPU6050 Sensor</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Current Sensor.avif" alt="Current Sensor">
+            <h3>Current Sensor</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Red LED.avif" alt="Red LED">
+            <h3>Red LED</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Green LED.avif" alt="Blue LED">
+            <h3>Green LED</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Buzzer.avif" alt="Buzzer">
+            <h3>Buzzer</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/2.2kΩ Resistor.webp" alt="2.2kΩ Resistor">
+            <h3>2.2kΩ Resistor</h3>
+        </div>
+        
+        <div class="card">
+            <img src="images/OLED Display.avif" alt="OLED Display">
+            <h3>OLED Display</h3>
+   
+        </div>
+
+
+        <div class="card">
+            <img src="images/Push Button.avif" alt="Push Button">
+             <h3>Push Button</h3>
+    
+        </div>
+
+        <div class="card">
+            <img src="images/Stepper Motor.avif" alt="Jumper Wires">
+            <h3>Stepper Motor</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Relay.avif" alt="Jumper Wires">
+            <h3>Relay</h3>
+        </div>
+
+        <div class="card">
+            <img src="images/Battery.avif" alt="Jumper Wires">
+            <h3>Battery</h3>
+        </div>
+    </div>
+</section>
+
+<section id="working">
+    <h2>Working Principle</h2>
+
+    <p class="working-intro">
+        The Drill Detection System continuously monitors
+        the operating condition of a drilling machine using
+        an RP2040 microcontroller and multiple sensors.
+        It identifies abnormal conditions by monitoring
+        vibration, current consumption, and temperature.
+    </p>
+
+    <div class="working-step">
+        <h3>1. Sensor Data Acquisition</h3>
+        <p>
+            The MPU6050 sensor measures vibration and movement
+            of the drilling machine. The current sensor monitors
+            motor current consumption, while the DS18B20 sensor
+            measures operating temperature.
+        </p>
+    </div>
+
+    <div class="working-step">
+        <h3>2. Data Processing</h3>
+        <p>
+            The ESP32-C3 microcontroller serves as the central processing unit of the Smart Drill Monitoring System. It acquires real-time data from the connected sensors, including vibration, current, and temperature sensors, and performs efficient data processing and analysis. By evaluating the sensor readings against predefined threshold values, the microcontroller identifies abnormal operating conditions, detects potential faults, and initiates appropriate alert mechanisms. Its integrated Wi-Fi and Bluetooth Low Energy (BLE) capabilities also enable wireless communication and support future IoT-based remote monitoring.
+
+        </p>
+    </div>
+
+    <div class="working-step">
+        <h3>3. Real-Time Monitoring</h3>
+        <p>
+            The OLED display presents sensor readings and
+            system status, allowing the operator to monitor
+            the drilling machine easily.
+        </p>
+    </div>
+
+    <div class="working-step">
+        <h3>4. Alert and Indication</h3>
+        <p>
+            LED indicators and a buzzer provide visual and
+            audio alerts whenever abnormal conditions are
+            detected. A push button provides user control
+            according to its programmed function.
+        </p>
+    </div>
+
+    <div class="working-step">
+        <h3>5. Continuous Monitoring</h3>
+        <p>
+            The system continuously monitors the drilling
+            machine and helps identify unusual vibration,
+            excessive current, and increased temperature
+            so preventive action can be taken.
+        </p>
+    </div>
+</section>
+
+<!-- LIVE MONITORING DASHBOARD -->
+<section id="dashboard">
+
+    <h2>Live Monitoring Dashboard</h2>
+
+    <p class="dashboard-intro">
+        Monitor drilling machine performance and
+        detect abnormal operating conditions in real time.
+    </p>
+
+    <!-- CONNECTION STATUS -->
+    <div class="device-status">
+        <span>ESP32 GLYPH C3 Connection</span>
+        <strong id="connectionStatus">Device Offline</strong>
+    </div>
+
+    <!-- SENSOR DATA CARDS -->
+    <div class="dashboard-cards">
+
+        <div class="monitor-card">
+            <h3>Vibration</h3>
+            <p id="vibrationValue">--</p>
+            <span>Vibration Reading</span>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Current</h3>
+            <p id="currentValue">--</p>
+            <span>Current Reading</span>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Temperature</h3>
+            <p id="temperatureValue">--</p>
+            <span>Temperature Reading</span>
+        </div>
+
+        <div class="monitor-card">
+            <h3>Machine Status</h3>
+            <p id="machineStatus">Waiting</p>
+            <span>Operating Condition</span>
+        </div>
+
+    </div>
+
+    <!-- DETECTION ALERT -->
+    <div class="alert-panel">
+
+        <h3>Detection Alerts</h3>
+
+        <p id="alertMessage">
+            No alerts detected. Waiting for sensor data.
+        </p>
+
+        <div id="alertHistory"></div>
+
+    </div>
+
+    <!-- SYSTEM INFORMATION -->
+    <div class="system-info">
+
+        <h3>System Information</h3>
+
+        <p>
+            Microcontroller:
+            <strong>ESP32 GLYPH C3</strong>
+        </p>
+
+        <p>
+            Communication:
+            <strong>Wi-Fi</strong>
+        </p>
+
+        <p>
+            Last Update:
+            <span id="lastUpdate">Waiting for data</span>
+        </p>
+
+    </div>
+
+</section>
+<!-- END LIVE MONITORING DASHBOARD -->
+
+<section id="team">
+    <h2>Our Team Members</h2>
+    <div class="cards">
+        <div class="card">Likhitha P R</div>
+        <div class="card">Lakshya</div>
+        <div class="card">Poorvika Y L</div>
+        <div class="card">Manwish U C</div>
+    </div>
+    
+</section>
+
+
+
+<section id="contact">
+
+    <button class="contact-btn" onclick="showContact()">
+        Contact Us
+    </button>
+
+    <div id="contactDetails" class="contact-details">
+
+        <h3>For further information about our Smart Drill Monitoring System, please feel free to contact our project team.</h3>
+
+        <p><strong>Likhitha P R</strong></p>
+        <p>Phone: <a href="tel:+918147589372">+918147589372</a></p>
+
+        <p><strong>Lakshya</strong></p>
+        <p>Phone: <a href="tel:+919380028901">+919380028901</a></p>
+
+        <p><strong>Poorvika Y L</strong></p>
+        <p>Phone: <a href="tel:+916361416744">+916361416744</a></p>
+
+        <p><strong>Manwish U C</strong></p>
+        <p>Phone: <a href="tel:+916360038307">+916360038307</a></p>
+
+       
+
+    </div>
+
+</section>
+
+
+<footer>
+    <p>© 2026 Drill Detection System | Engineering Team Project</p>
+</footer>
+
+<!-- FULL SCREEN COMPONENT IMAGE POPUP -->
+<div class="image-modal" id="imageModal" aria-hidden="true">
+
+    <button class="modal-close" id="modalClose"
+            type="button" aria-label="Close">
+        &times;
+    </button>
+
+    <img id="modalImage" src="" alt="Component Image">
+
+    <p id="modalCaption"></p>
+
+</div>
+
+<script src="script.js"></script>
